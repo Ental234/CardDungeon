@@ -63,6 +63,8 @@
     <Compile Include="Assets\Script\System\UnitStats.cs" />
     <Compile Include="Assets\Script\Enum\ItemType.cs" />
     <Compile Include="Assets\Script\Card\CardData.cs" />
+    <Compile Include="Assets\Script\System\Stage\CameraController.cs" />
+    <Compile Include="Assets\Script\System\Stage\RoomTransition.cs" />
     <Compile Include="Assets\Script\Player\PlayerSystem\PlayerInputHandler.cs" />
     <Compile Include="Assets\Input\GameInput.cs" />
     <Compile Include="Assets\Script\System\Item\InventoryUI.cs" />
@@ -86,7 +88,9 @@
     <Compile Include="Assets\Script\System\Skill\AuraController.cs" />
     <Compile Include="Assets\Script\System\Skill\EffectDamage.cs" />
     <Compile Include="Assets\Script\System\Skill\EffectStatBuff.cs" />
+    <Compile Include="Assets\Script\System\Stage\DungeonGenerator.cs" />
     <Compile Include="Assets\Script\Enum\CardEffectType.cs" />
+    <Compile Include="Assets\Script\System\Stage\RoomTemplate.cs" />
     <Compile Include="Assets\Script\Player\PlayerSystem\UIFollowTarget.cs" />
     <Compile Include="Assets\Script\Enemy\BossPattern.cs" />
     <Compile Include="Assets\Script\Card\Handmanager.cs" />
@@ -109,6 +113,7 @@
     <Compile Include="Assets\Script\Enemy\BossBase.cs" />
     <Compile Include="Assets\Script\System\GameOverManager.cs" />
     <Compile Include="Assets\Script\Enum\ItemRarity.cs" />
+    <Compile Include="Assets\Script\System\Stage\MinimapUI.cs" />
     <Compile Include="Assets\Script\System\Skill\EffectResource.cs" />
     <Compile Include="Assets\Script\System\Item\DroppedItem.cs" />
     <Compile Include="Assets\Script\Enum\TargetType.cs" />
