@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21fabdea0fd457d48a5cb27d5adb7c4a, type: 3}
+  m_Name: TestSword
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentData
+  itemName: "\uD14C\uC2A4\uD2B8\uC6A9\uAC80"
+  description: "\uC6B4\uC601\uC790 \uC804\uC6A9 \uCE58\uD2B8 \uC544\uC774\uD15C"
+  icon: {fileID: -855298285791758126, guid: 39e4fc8641e8c34408c95f6b089c61ec, type: 3}
+  itemType: 0
+  rarity: 0
+  slot: 0
+  bonusMaxHealth: 10
+  bonusHealthRegen: 10
+  bonusDefense: 10
+  bonusDamageReduction: 0
+  bonusMaxMana: 10
+  bonusManaRegen: 10
+  bonusDrawSpeed: 10
+  bonusAttackDamage: 0
+  bonusMoveSpeed: 0
+  bonusDashCooldown: 0
+  bonusMaxHandSize: 0
+  bonusStartHandCount: 0
+  bonusCastRange: 0
+  bonusAoeRadius: 0

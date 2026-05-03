@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1050063f7133424cae36ee29c316d15, type: 3}
+  m_Name: firecan
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: firecan
+  description: "\uC801\uC5D0\uAC8C \uB370\uBBF8\uC9C0\uB97C \uC90D\uB2C8\uB2E4."
+  icon: {fileID: 0}
+  inputType: 2
+  cooldown: 1
+  maxChargeTime: 2
+  stopMoveOnUse: 0
+  manaCost: 10
+  targetType: 0
+  castRange: 5
+  useSound: {fileID: 0}
+  value: 50
+  duration: 3
+  isPermanent: 0
+  damageMultiplier: 1
+  aoeRadius: 2
+  projectilePrefab: {fileID: 2967534786513913761, guid: d4719efdb53a28541a1b91b255dbd632, type: 3}
+  hitEffectPrefab: {fileID: 0}
+  buffTarget: 0

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 535c5b13bb3714b45a534244ca1b0e07, type: 3}
+  m_Name: Character_Knight
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: A
+  description: 
+  characterIcon: {fileID: 0}
+  characterPrefab: {fileID: 0}
+  maxHealth: 50
+  healthRegen: 1
+  defense: 0
+  maxMana: 50
+  manaRegen: 3
+  drawSpeed: 1
+  attackDamage: 10
+  moveSpeed: 5
+  maxHandSize: 5
+  startHandCount: 4
+  dashType: 0
+  dashDistance: 5
+  dashCooldown: 1
+  dashDuration: 0.2
+  dashEffectPrefab: {fileID: 0}
+  startingDeck:
+  - {fileID: 11400000, guid: cf1e7a108ec327841b4e2985f0d8f19d, type: 2}
+  - {fileID: 11400000, guid: 9477b329403b40841bff86c983dfcef0, type: 2}
+  - {fileID: 11400000, guid: fe6d27f0bcf54d045a007c72b0a3efc3, type: 2}
+  - {fileID: 11400000, guid: c7a6821d545b9b540bde12c9c1b7cec6, type: 2}
+  - {fileID: 11400000, guid: 4c3e535923340994c911c2b20a6ac97b, type: 2}
+  - {fileID: 11400000, guid: 43c281091b9c0ec41969fc070859dc11, type: 2}
+  skillQ: {fileID: 11400000, guid: cf1e7a108ec327841b4e2985f0d8f19d, type: 2}
+  skillE: {fileID: 11400000, guid: c7a6821d545b9b540bde12c9c1b7cec6, type: 2}
+  skillR: {fileID: 11400000, guid: fe6d27f0bcf54d045a007c72b0a3efc3, type: 2}
+  passives:
+  - {fileID: 0}

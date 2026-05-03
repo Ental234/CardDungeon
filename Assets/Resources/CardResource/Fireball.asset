@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1050063f7133424cae36ee29c316d15, type: 3}
+  m_Name: Fireball
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: Fireball
+  description: "\uB9C8\uC6B0\uC2A4 \uBC29\uD5A5\uC73C\uB85C \uD654\uC5FC\uAD6C\uB97C
+    \uB0A0\uB9BD\uB2C8\uB2E4."
+  icon: {fileID: 0}
+  inputType: 3
+  cooldown: 1
+  maxChargeTime: 2
+  stopMoveOnUse: 1
+  manaCost: 10
+  targetType: 0
+  castRange: 5
+  useSound: {fileID: 0}
+  value: 100
+  duration: 3
+  isPermanent: 0
+  damageMultiplier: 1
+  aoeRadius: 2
+  projectilePrefab: {fileID: 2967534786513913761, guid: 2acb7b0c72700e44e8d253f873898861, type: 3}
+  hitEffectPrefab: {fileID: 0}
+  buffTarget: 0
